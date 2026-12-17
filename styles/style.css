@@ -97,6 +97,7 @@
 
 .card-decor {
   position: relative;
+  border-block-end: 2px solid var(--accent-color);
 }
 
 .label {
